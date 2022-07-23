@@ -1,0 +1,1 @@
+This is a page we created in order to understand how Git works and how we can add an existing project to our git repository. These days it is git is a very essential part of any developer's understanding. Fore information you can visit Git on google to learn about it more.
